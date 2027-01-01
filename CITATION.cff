@@ -1,0 +1,5 @@
+cff-version: "1.2.0"
+message: "Please cite the accompanying author preprint."
+title: "Lowering the peak cost between optimal acyclic orientations"
+authors: [{"family-names": "Metcalfe", "given-names": "Brian", "orcid": "https://orcid.org/0009-0002-5777-0447"}]
+preferred-citation: {"type": "unpublished", "authors": [{"family-names": "Metcalfe", "given-names": "Brian", "orcid": "https://orcid.org/0009-0002-5777-0447"}], "title": "Lowering the peak cost between optimal acyclic orientations", "notes": "Author preprint"}
